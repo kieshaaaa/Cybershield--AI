@@ -131,12 +131,6 @@ Random Forest demonstrated higher performance in detecting complex attack patter
 
 ---
 
-##  Author
-
-Rumani Dadyala
-B.Tech Control & Automation
-
----
 
 ##  Contribution
 
